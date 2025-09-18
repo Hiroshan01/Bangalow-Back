@@ -1,0 +1,1 @@
+export const isValidMobile = (mobile) => /^(0\d{9}|011\d{7})$/.test(mobile);
